@@ -7,9 +7,9 @@ describe('SSR / SSG portal markup', () => {
 
     expect(html).toContain('uucow')
     expect(html).toContain('哞工具箱')
-    expect(html).toContain('轻量、本地运行、')
-    expect(html).toContain('免登录')
-    expect(html).toContain('100% 浏览器本地处理 · 数据不上传 · 零广告')
+    expect(html).toContain('轻量、')
+    expect(html).toContain('开箱即用')
+    expect(html).toContain('100% 浏览器本地处理 · 数据不上传 · 无需注册账号 · 零广告')
 
     expect(html).toContain('href="https://calendar.uucow.com"')
     expect(html).toContain('href="https://mark.uucow.com"')

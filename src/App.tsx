@@ -171,22 +171,13 @@ function App() {
 
         <main className="portal-main">
           <section className="hero-section" aria-labelledby="hero-heading">
-            <span className="hero-eyebrow">
-              <span className="brand-accent-dot" aria-hidden="true" />
-              Moo 系列纯前端工具矩阵
-            </span>
-
             <h1 id="hero-heading" className="hero-title">
-              轻量、本地运行、<span className="hero-title-accent">免登录</span>的在线小工具
+              轻量、<span className="hero-title-accent">开箱即用</span>的在线小工具
             </h1>
-
-            <p className="hero-lead">
-              uucow 哞工具箱专注于开箱即用的日常效率工具。所有运算均在您的浏览器内直接执行，无需注册账号，也不依赖后端服务器。
-            </p>
 
             <div className="trust-bar" role="note" aria-label="本地隐私承诺">
               <span className="trust-dot" aria-hidden="true" />
-              <p className="trust-text">100% 浏览器本地处理 · 数据不上传 · 零广告</p>
+              <p className="trust-text">100% 浏览器本地处理 · 数据不上传 · 无需注册账号 · 零广告</p>
             </div>
           </section>
 

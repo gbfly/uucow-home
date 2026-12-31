@@ -12,10 +12,10 @@
   background-color: var(--surface);
   border-radius: var(--radius-xl);
   box-shadow: var(--shadow-shell);
-  padding: 32px 36px 30px;
+  padding: 28px 36px 28px;
   display: flex;
   flex-direction: column;
-  gap: 28px;
+  gap: 22px;
 }
 
 /* Header */
@@ -123,35 +123,21 @@
 .portal-main {
   display: flex;
   flex-direction: column;
-  gap: 28px;
+  gap: 20px;
 }
 
 /* Hero & Trust Bar */
 .hero-section {
   display: flex;
   flex-direction: column;
-  gap: 18px;
-}
-
-.hero-eyebrow {
-  display: inline-flex;
-  align-items: center;
-  gap: 8px;
-  align-self: flex-start;
-  padding: 6px 14px;
-  border-radius: 999px;
-  background: linear-gradient(145deg, var(--surface-elevated-top), var(--surface-elevated-bottom));
-  box-shadow: var(--shadow-extruded-sm);
-  font-size: 0.8125rem;
-  font-weight: 600;
-  color: var(--text-secondary);
+  gap: 12px;
 }
 
 .hero-title {
   margin: 0;
-  font-size: clamp(1.625rem, 3.4vw, 2.375rem);
+  font-size: clamp(1.5rem, 2.9vw, 2rem);
   font-weight: 800;
-  line-height: 1.24;
+  line-height: 1.2;
   letter-spacing: -0.025em;
   color: var(--text-primary);
 }
@@ -160,18 +146,11 @@
   color: var(--accent-coral-ink);
 }
 
-.hero-lead {
-  margin: 0;
-  max-width: 660px;
-  font-size: 1rem;
-  color: var(--text-secondary);
-}
-
 .trust-bar {
   display: flex;
   align-items: center;
   gap: 12px;
-  padding: 14px 20px;
+  padding: 10px 16px;
   border-radius: var(--radius-md);
   background: linear-gradient(145deg, var(--surface-well-top), var(--surface-well-bottom));
   box-shadow: var(--shadow-inset-well);
