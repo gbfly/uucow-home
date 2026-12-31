@@ -69,5 +69,5 @@ pnpm preview
    - **Build command**：`pnpm run build`
    - **Deploy command**：`npx wrangler deploy`
    - **Environment variables（可选）**：`NODE_VERSION = 22`
-3. 部署成功后，在 Worker 项目的 **Settings** → **Domains & Routes** → **Add** → **Custom Domain** 中绑定主域名（例如 `example.com`）及按需配置子域名（例如 `calendar.example.com`、`water.example.com`）。
+3. 部署成功后，在 Worker 项目的 **Settings** → **Domains & Routes** → **Add** → **Custom Domain** 中绑定主域名（例如 `example.com`）及按需配置子域名（例如 `calendar.example.com`、`mark.example.com`）。
 4. 等待 SSL/TLS 证书签发为 `Active` 后，即可通过 `https://example.com` 访问，且 `public/_headers` 中的 CSP 与缓存策略会自动生效。

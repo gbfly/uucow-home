@@ -18,7 +18,7 @@ describe('tools registry', () => {
 
     expect(liveTools.map((tool) => tool.url)).toEqual([
       'https://calendar.uucow.com',
-      'https://water.uucow.com',
+      'https://mark.uucow.com',
     ])
     expect(plannedTools.length).toBeGreaterThanOrEqual(1)
     expect(plannedTools.length).toBeLessThanOrEqual(2)

@@ -12,7 +12,7 @@ describe('SSR / SSG portal markup', () => {
     expect(html).toContain('100% 浏览器本地处理 · 数据不上传 · 零广告')
 
     expect(html).toContain('href="https://calendar.uucow.com"')
-    expect(html).toContain('href="https://water.uucow.com"')
+    expect(html).toContain('href="https://mark.uucow.com"')
     expect(html).toContain('已上线')
     expect(html).toContain('规划中')
     expect(html).toContain('纯本地')

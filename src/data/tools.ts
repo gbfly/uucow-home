@@ -49,8 +49,8 @@ export const TOOLS: readonly ToolItem[] = [
     description:
       '基于浏览器 Canvas 2D 实时渲染平铺文字水印，支持拖拽与粘贴导入、角度字号透明度调节及原分辨率导出。',
     status: 'live',
-    url: 'https://water.uucow.com',
-    domainLabel: 'water.uucow.com',
+    url: 'https://mark.uucow.com',
+    domainLabel: 'mark.uucow.com',
     previewImage: '/previews/moomark.svg',
     previewAlt: 'MooMark 图片水印界面预览：显示多图导入与斜向平铺水印画布',
     features: ['纯本地', '离线可用'],
