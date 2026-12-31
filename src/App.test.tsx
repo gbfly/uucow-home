@@ -13,6 +13,12 @@ describe('SSR / SSG portal markup', () => {
 
     expect(html).toContain('href="https://calendar.uucow.com"')
     expect(html).toContain('href="https://mark.uucow.com"')
+    expect(html).toContain('MooCalendar')
+    expect(html).toContain('哞历')
+    expect(html).toContain('MooMark')
+    expect(html).toContain('哞印')
+    expect(html).toContain('aria-labelledby="tool-title-moocalendar"')
+    expect(html).toContain('loading="lazy"')
     expect(html).toContain('已上线')
     expect(html).toContain('规划中')
     expect(html).toContain('纯本地')

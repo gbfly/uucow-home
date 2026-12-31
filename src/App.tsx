@@ -66,14 +66,14 @@ function ToolCardInner({ tool }: { tool: ToolItem }) {
           alt={tool.previewAlt}
           width={640}
           height={360}
-          loading="eager"
+          loading={isLive ? 'eager' : 'lazy'}
         />
       </div>
 
       <div className="tool-card-body">
         <div className="tool-card-top">
           <div className="tool-heading">
-            <h3 className="tool-name">
+            <h3 id={`tool-title-${tool.id}`} className="tool-name">
               <span>{tool.name}</span>
               <span className="tool-zh-name">{tool.zhName}</span>
             </h3>
@@ -205,7 +205,7 @@ function App() {
                     key={tool.id}
                     href={tool.url}
                     className="tool-card is-live"
-                    aria-label={`${tool.name} ${tool.zhName} — ${tool.tagline}`}
+                    aria-labelledby={`tool-title-${tool.id}`}
                   >
                     <ToolCardInner tool={tool} />
                   </a>
@@ -213,7 +213,7 @@ function App() {
                   <article
                     key={tool.id}
                     className="tool-card is-planned"
-                    aria-label={`${tool.name} ${tool.zhName}（规划中）`}
+                    aria-labelledby={`tool-title-${tool.id}`}
                   >
                     <ToolCardInner tool={tool} />
                   </article>
