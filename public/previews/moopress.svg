@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" fill="none">
+  <defs>
+    <linearGradient id="cpCanvas" x1="0" y1="0" x2="640" y2="360" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#e4ebf3" />
+      <stop offset="100%" stop-color="#d8e1ec" />
+    </linearGradient>
+    <filter id="cpShadow" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="8" dy="10" stdDeviation="10" flood-color="#92a4bc" flood-opacity="0.38" />
+      <feDropShadow dx="-5" dy="-5" stdDeviation="7" flood-color="#ffffff" flood-opacity="0.8" />
+    </filter>
+  </defs>
+
+  <rect width="640" height="360" rx="22" fill="url(#cpCanvas)" />
+
+  <g filter="url(#cpShadow)">
+    <rect x="92" y="42" width="456" height="276" rx="26" fill="#eef3f8" />
+  </g>
+
+  <!-- Split compare frame -->
+  <rect x="120" y="70" width="400" height="170" rx="20" fill="#dfe7f1" />
+  <rect x="128" y="78" width="192" height="154" rx="14" fill="#cfdbe9" />
+  <rect x="320" y="78" width="192" height="154" rx="14" fill="#e6edf6" />
+
+  <!-- Divider handle -->
+  <line x1="320" y1="78" x2="320" y2="232" stroke="#ff825c" stroke-width="3" stroke-dasharray="6 4" />
+  <circle cx="320" cy="155" r="16" fill="#ffffff" filter="url(#cpShadow)" />
+  <circle cx="320" cy="155" r="6" fill="#ff825c" />
+
+  <!-- Before / After badges -->
+  <rect x="148" y="96" width="84" height="26" rx="13" fill="#ffffff" fill-opacity="0.85" />
+  <text x="190" y="113" fill="#535e72" font-family="sans-serif" font-size="11" font-weight="700" text-anchor="middle">2.4 MB</text>
+
+  <rect x="408" y="96" width="84" height="26" rx="13" fill="#ff825c" fill-opacity="0.16" />
+  <text x="450" y="113" fill="#d9522b" font-family="sans-serif" font-size="11" font-weight="700" text-anchor="middle">320 KB</text>
+
+  <!-- Format chips -->
+  <rect x="120" y="258" width="84" height="34" rx="17" fill="#ffffff" filter="url(#cpShadow)" />
+  <text x="162" y="279" fill="#1f242e" font-family="sans-serif" font-size="11" font-weight="700" text-anchor="middle">WebP</text>
+
+  <rect x="218" y="258" width="84" height="34" rx="17" fill="#e2e9f2" />
+  <text x="260" y="279" fill="#535e72" font-family="sans-serif" font-size="11" font-weight="600" text-anchor="middle">AVIF</text>
+
+  <rect x="316" y="258" width="84" height="34" rx="17" fill="#e2e9f2" />
+  <text x="358" y="279" fill="#535e72" font-family="sans-serif" font-size="11" font-weight="600" text-anchor="middle">PNG</text>
+
+  <rect x="424" y="258" width="96" height="34" rx="17" fill="#dce4ef" />
+  <text x="472" y="279" fill="#768296" font-family="sans-serif" font-size="11" font-weight="700" text-anchor="middle">COMING SOON</text>
+</svg>
