@@ -47,14 +47,14 @@ export const TOOLS: readonly ToolItem[] = [
     zhName: '哞印',
     tagline: '本地批量图片平铺水印工具',
     description:
-      'MooMark 哞印是一款纯前端批量图片水印工具，基于浏览器 Canvas 2D 实时渲染平铺文字水印，支持拖拽与粘贴导入、角度字号透明度调节及原分辨率导出。',
+      '基于浏览器 Canvas 2D 实时渲染平铺文字水印，支持拖拽与粘贴导入、角度字号透明度调节及原分辨率导出；自动检测照片中的 EXIF 与 GPS 定位信息，导出时一并清除，防止隐私泄露。',
     status: 'live',
     url: 'https://mark.uucow.com',
     domainLabel: 'mark.uucow.com',
     previewImage: '/previews/moomark.svg',
     previewAlt: 'MooMark 哞印界面预览：显示多图导入与斜向平铺水印画布',
     features: ['纯本地', '离线可用'],
-    highlights: ['批量处理', 'Canvas 实时预览', '原图导出不上传'],
+    highlights: ['批量处理', 'EXIF 检测与清除', '原图导出不上传'],
   },
   {
     id: 'moopress',
